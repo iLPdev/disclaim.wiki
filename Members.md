@@ -1,3 +1,8 @@
-* Dave Anter, vox, rhythm, lead
-* Dave Puttre, bass, backup vox
-* Greg Benson, percussion, backup vox
+# David Anter
+_(vocals, rhythm and lead quitar)_
+
+# David Vincent Puttre
+_(bass and backup vocals)_
+
+# Greg Benson
+_(percussion and backup vocals)_
