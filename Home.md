@@ -4,5 +4,5 @@ _Disclaim_ was a progressive -- and furious -- "alternative" rock trio active fr
 
 Members were:
 * Dave Anter, vox, rhythm, lead
-* Dave Puttre, bass, backup vox
+* David Vincent Puttre, bass, backup vox
 * Greg Benson, percussion, backup vox
