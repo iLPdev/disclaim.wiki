@@ -1,3 +1,2 @@
-[Opportunity](https://github.com/iLPdev/disclaim/wiki/Opportunity)
-
-[Wicked](https://github.com/iLPdev/disclaim/wiki/Wicked)
+* [Opportunity](https://github.com/iLPdev/disclaim/wiki/Opportunity)
+* [Wicked](https://github.com/iLPdev/disclaim/wiki/Wicked)
