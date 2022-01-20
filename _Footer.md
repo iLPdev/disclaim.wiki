@@ -1,1 +1,1 @@
-<img src="https://github.com/iLPdev/disclaim/blob/main/diSCLAiM_tapecover.gif" height="100">
+<img src="https://github.com/iLPdev/disclaim/blob/main/images/diSCLAiM_tapecover.gif" height="100">
