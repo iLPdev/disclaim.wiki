@@ -1,1 +1,1 @@
-![](https://github.com/iLPdev/disclaim/blob/main/diSCLAiM_sticker_full.jpg)
+![](https://github.com/iLPdev/disclaim/blob/main/images/diSCLAiM_sticker_full.jpg)
