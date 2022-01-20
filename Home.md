@@ -1,5 +1,8 @@
 Welcome to the Disclaim Wiki!
 
-_Disclaim_ was a progressive -- and furious -- "alternative" rock trio hailing from Humboldt County, California. 
+_Disclaim_ was a progressive -- and furious -- "alternative" rock trio active from 1994-1996 in Humboldt County, California. 
 
-Initially called _Arcane_, Disclaim was active from 1994-1996.
+Members were:
+* Dave Anter, vox, rhythm, lead
+* Dave Puttre, bass, backup vox
+* Greg Benson, percussion, backup vox
