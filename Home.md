@@ -1,5 +1,5 @@
 Welcome to the Disclaim Wiki!
 
-Disclaim was a progressive -- and furious -- "alternative" rock trio hailing from Humboldt County, California. 
+_Disclaim_ was a progressive -- and furious -- "alternative" rock trio hailing from Humboldt County, California. 
 
-Initially called Arcane, they were active from 1994-1996.
+Initially called Arcane, Disclaim was active from 1994-1996.
