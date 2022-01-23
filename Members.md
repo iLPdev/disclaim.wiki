@@ -1,8 +1,8 @@
 # David Anter
-_(vocals, rhythm and lead quitar)_
+_(🎙️ vocals & 🎸 quitar)_
 
 # David Vincent Puttre
-_(bass and backup vocals)_
+_(🎸 bass)_
 
 # Greg Bentson
-_(percussion and backup vocals)_
+_(🥁 drums)_
