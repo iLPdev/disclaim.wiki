@@ -1,6 +1,6 @@
 (music: Dave Anter, Dave Puttre, & Greg Bentson; words: Dave Anter)
 
-INTRO _(by Christina Rosseti, 1830-1894)_
+INTRO _by Christina Rosseti (1830-1894)_
 ```
 who has seen the wind?
 neither you nor I
