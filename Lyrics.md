@@ -4,3 +4,4 @@
 * [Opportunity](https://github.com/iLPdev/disclaim/wiki/Opportunity)
 * [Pass the Vinegar](https://github.com/iLPdev/disclaim/wiki/Pass-the-Vinegar)
 * [(R)evolution](https://github.com/iLPdev/disclaim/wiki/(r)evolution)
+* [Sedition](https://github.com/iLPdev/disclaim/wiki/Sedition)
