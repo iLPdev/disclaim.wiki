@@ -1,4 +1,4 @@
-(music: Dave Anter & Wes Miller; words: Dave Anter
+_(music: Dave Anter & Wes Miller; words: Dave Anter)_
 
 ```
 in sedition to the modern age
