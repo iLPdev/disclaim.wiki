@@ -4,3 +4,4 @@
 * [Opportunity](https://github.com/iLPdev/disclaim/wiki/Opportunity)
 * [Pass the Vinegar](https://github.com/iLPdev/disclaim/wiki/Pass-the-Vinegar)
 * [(R)evolution](https://github.com/iLPdev/disclaim/wiki/(r)evolution)
+<img src="https://github.com/iLPdev/disclaim/blob/main/images/cassette/demo/remaster%20assets/disclaim_demo_tape_insert_-_remaster_-_lyrics.jpg" alt="demo lyrics sheet" "style="float: right">
