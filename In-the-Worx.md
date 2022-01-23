@@ -1,7 +1,7 @@
 (music: Dave Anter, Dave Puttre, & Greg Bentson)
 
 
-_(intro: Christina Rossetti, 1830-1894)_
+_(intro: '[Who Has Seen the Wind?](https://nationalpoetryday.co.uk/poem/who-has-seen-the-wind/)` by Christina Rossetti, 1830-1894)_
 ```
 who has seen the wind?
 neither you nor I
