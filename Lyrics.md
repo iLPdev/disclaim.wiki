@@ -3,5 +3,6 @@
 * [k(NO)w](https://github.com/iLPdev/disclaim/wiki/k(NO)w)
 * [Opportunity](https://github.com/iLPdev/disclaim/wiki/Opportunity)
 * [Pass the Vinegar](https://github.com/iLPdev/disclaim/wiki/Pass-the-Vinegar)
+* [Patchwork 13](https://github.com/iLPdev/disclaim/wiki/Patchwork-13)
 * [(R)evolution](https://github.com/iLPdev/disclaim/wiki/(r)evolution)
 * [Sedition](https://github.com/iLPdev/disclaim/wiki/Sedition)
