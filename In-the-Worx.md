@@ -36,6 +36,4 @@ no doubt we'd be better served
 when was the first time?
 or the last time?
 [in live versions: we made love?]
-
-(verse 4)
 ```
