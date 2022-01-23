@@ -1,7 +1,7 @@
 (music: Dave Anter, Dave Puttre, & Greg Bentson)
 
 
-_(intro: Christina Rossetti [1830-1894]_
+_(intro: Christina Rossetti, 1830-1894)_
 ```
 who has seen the wind?
 neither you nor I
