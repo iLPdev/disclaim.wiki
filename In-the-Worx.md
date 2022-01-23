@@ -1,6 +1,7 @@
-(music: Dave Anter, Dave Puttre, & Greg Bentson; words: Dave Anter)
+(music: Dave Anter, Dave Puttre, & Greg Bentson)
 
-INTRO _by Christina Rosseti (1830-1894)_
+
+_(intro: Christina Rossetti [1830-1894]_
 ```
 who has seen the wind?
 neither you nor I
@@ -11,7 +12,9 @@ who has seen the wind?
 neither I nor you
 but when leaves hang trembling
 the wind is passing through
-
+```
+_(words: Dave Anter)_
+```
 we might be under the spell of their words
 they say it's for us or the good of the country
 we used to be farmers and now we're the poor
@@ -34,6 +37,9 @@ what could have become
 no doubt we'd be better served
 
 when was the first time?
-or the last time?
-[in live versions: we made love?]
+or the last time?*
 ```
+
+## Notes
+\* In the demo and live versions, Dave adds a final line:
+`we made love?`
