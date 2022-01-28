@@ -6,8 +6,7 @@ _(🎙️ vocals & 🎸 quitar)_
 # David Vincent Puttre
 _(🎸 bass)_
 
-b.1972
-d.2016
+1972-2016 (RIP)
 
 # Greg Bentson
 _(🥁 drums)_
