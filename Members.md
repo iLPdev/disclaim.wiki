@@ -6,6 +6,8 @@ _(🎙️ vocals & 🎸 quitar)_
 # David Vincent Puttre
 _(🎸 bass)_
 
+![david vincent puttre](https://github.com/iLPdev/disclaim/blob/main/images/Dave%20Puttre/dave-cropped.jpg)
+
 1972-2016 (RIP)
 
 # Greg Bentson
