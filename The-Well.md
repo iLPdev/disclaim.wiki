@@ -27,3 +27,14 @@ you're still trying to baptize the rhythm
 to put the float to concrete
 I know you've got some kind of system
 this is the last time we meet
+
+come to the well
+put your body up for sale
+and if I promise not to tell
+about the weather or anything else
+raise your hands and ring the bell
+
+you're still trying to baptize the rhythm
+to put the float to concrete
+I know you've got some kind of system
+this is the last time we meet
