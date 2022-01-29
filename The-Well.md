@@ -1,3 +1,6 @@
+_(music & words by Paul Miller of Narthex Structure)_
+...
+
 keep your clouds away from me  
 I've got another plan  
 listening stare at the counts and dance for rain  
