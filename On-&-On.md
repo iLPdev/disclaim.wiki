@@ -14,7 +14,7 @@ perhaps we've been destructive
 but to ourselves only  
 
 we have yet to see  
-the fruit of out ambitions  
+the fruit of our ambitions  
 with all of life's conditions  
 we go on and on  
 
