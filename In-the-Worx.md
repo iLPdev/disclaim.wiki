@@ -5,8 +5,8 @@ _(intro: '[Who Has Seen the Wind?](https://nationalpoetryday.co.uk/poem/who-has-
 ```
 who has seen the wind?
 neither you nor I
-but when leaves hang trembling
-the wind is passing through
+but when trees bow down their heads
+the wind is passing by
 
 who has seen the wind?
 neither I nor you
