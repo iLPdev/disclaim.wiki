@@ -25,7 +25,7 @@ coerce us to work and pay for their system
 educate so as to keep us in line
 total control of the means of production
 
-[unclear] as a whole they ignore
+(while dressing the wounds?) the whole they ignore
 they're forcing us all to sell them our labor
 there is no frontier to [welcome to bust?]
 the laws will be [fast?] to work in our favor
