@@ -1,3 +1,4 @@
+* [Don't Be Afriad](https://github.com/iLPdev/disclaim/wiki/Don't-Be-Afraid)
 * [Opportunity](https://github.com/iLPdev/disclaim/wiki/Opportunity)
 * [Pass the Vinegar](https://github.com/iLPdev/disclaim/wiki/Pass-the-Vinegar)
 * [k(NO)w](https://github.com/iLPdev/disclaim/wiki/k(NO)w)
